@@ -15,3 +15,10 @@ While **West** ($725,457.82) and **East** ($678,781.24) generate comparable top-
 
 ## Dashboard Preview
 ![Regional Sales and Profit Performance](dashboard_preview.png)
+
+## Interactive Pivot Dashboard Update (v2)
+- Added a `Pivot_Dashboard` worksheet breaking down **Category Sales by Region** (`$2,297,201` total sales across Central, East, South, and West).
+- Included interactive **Segment** (Consumer, Corporate, Home Office) and **Ship Mode** (First Class, Same Day, Second Class, Standard Class) slicers for dynamic filtering.
+- Key takeaway: **Technology** leads overall category sales (`$836,154`), with **West** (`$725,458`) and **East** (`$678,781`) driving the bulk of regional revenue.
+
+![Category Sales by Region Pivot Dashboard](pivot_dashboard.png)
